@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3908db6d42ac4d729b22d2189b68b065, type: 3}
+  m_Name: Rhib
+  m_EditorClassIdentifier: 
+  provenance: "All AUTHORED, a generic 11 m rigid inflatable: size as in the Reckoning spike's RHIB, mass 8000 kg, GM 1.5 m, gyradii from a uniform box of its size, added fractions as for the destroyer, thrust and yaw moment chosen for about 10 m/s at 40 percent throttle."
+  lengthM: 11
+  beamM: 3.5
+  heightM: 1.4
+  designDraftM: 0.45
+  massKg: 8000
+  metacentricHeightM: 1.5
+  gyradiusM: {x: 3.2, y: 3.33, z: 1.09}
+  addedMassFraction: {x: 0.5, y: 0.8, z: 0.05}
+  addedInertiaFraction: {x: 0.8, y: 0.5, z: 0.15}
+  probesAcross: 3
+  probesAlong: 6
+  heaveDampingRatio: 0.2
+  quadraticDragCd: 0.5
+  dragAxisScale: {x: 0.2, y: 1, z: 0.1}
+  maxThrustN: 15000
+  maxYawMomentNm: 40000

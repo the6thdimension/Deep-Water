@@ -5,8 +5,8 @@ Orders, and it reaches the same state, bit for bit, on every tick. Replay, save 
 if", and finding the exact tick two runs parted all follow from that.
 
 This is phase 0: the core and its tests, with no game in it yet. It is pure C#, with no engine
-references (the compiled assembly references only `netstandard`), and nothing else in the project
-uses it yet.
+references (the compiled assembly references only `netstandard`). The first user is the vessels
+rule pack in `Assets/POSEIDON/Vessels`, whose tests also run this package's `BannedApiGuard`.
 
 ## Vocabulary
 

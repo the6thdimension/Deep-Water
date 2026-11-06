@@ -19,7 +19,7 @@ namespace POSEIDON.Reckoning.Tests
     ///
     /// Fails closed: a token it cannot resolve is reported as a violation, not skipped.
     /// </summary>
-    internal static class BannedApiGuard
+    public static class BannedApiGuard
     {
         public readonly struct Report
         {

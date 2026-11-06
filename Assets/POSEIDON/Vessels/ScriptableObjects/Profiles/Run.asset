@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4e7ba5e027c4b6aa06ee0caf2521ab9, type: 3}
+  m_Name: Run
+  m_EditorClassIdentifier: 
+  library: {fileID: 11400000, guid: 8eabcb50fe020864bbc58fae47c82756, type: 2}
+  destroyer: {fileID: 11400000, guid: 11d1a0c1e5d44a0fb0a1000000000001, type: 2}
+  rhib: {fileID: 11400000, guid: 11d1a0c1e5d44a0fb0a1000000000002, type: 2}
+  rules: {fileID: 11400000, guid: 11d1a0c1e5d44a0fb0a1000000000003, type: 2}
+  scenarioSeed: 1442
+  durationSeconds: 240
+  seaLevelM: 0
+  rhibStartXZ: {x: 300, y: 0}
+  rhibHeadingDeg: 270
+  seaSteps:
+  - atSeconds: 0
+    douglasSea: 2
+    douglasSwell: 1
+    windFromDeg: 45
+    swellFromDeg: 110
+    transitionSeconds: 20
+  - atSeconds: 60
+    douglasSea: 3
+    douglasSwell: 2
+    windFromDeg: 45
+    swellFromDeg: 110
+    transitionSeconds: 20
+  - atSeconds: 120
+    douglasSea: 4
+    douglasSwell: 2
+    windFromDeg: 45
+    swellFromDeg: 110
+    transitionSeconds: 20
+  - atSeconds: 180
+    douglasSea: 5
+    douglasSwell: 3
+    windFromDeg: 45
+    swellFromDeg: 110
+    transitionSeconds: 20
+  driveSteps:
+  - atSeconds: 100
+    vessel: 1
+    throttle: 0.4
+    rudder: 0
+  - atSeconds: 145
+    vessel: 1
+    throttle: -0.2
+    rudder: 0
+  - atSeconds: 165
+    vessel: 1
+    throttle: 0
+    rudder: 0

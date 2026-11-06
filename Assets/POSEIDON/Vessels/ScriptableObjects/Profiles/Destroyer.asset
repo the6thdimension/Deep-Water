@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3908db6d42ac4d729b22d2189b68b065, type: 3}
+  m_Name: Destroyer
+  m_EditorClassIdentifier: 
+  provenance: "Copied from General Quarters (read only), Assets/General Quarters/ScriptableObjects/DDG51_GQ_Hull.asset: massKg 8716750, designDraftM 6.523, waterlineLengthM 141, gyradiusM x 35.25 y 35.25 z 6.56, metacentricHeightM 1.5 (that asset marks it AUTHORED because DDG-51 KG and GM are not public); beam 17.7 from the same profile's provenance (141 x 17.7 m). AUTHORED here: heightM 13 (keel to deck for the box), probe grid 9 x 24, added mass and inertia fractions (the Reckoning spike's order-of-magnitude values), heaveDampingRatio and quadraticDragCd (General Quarters' DDG51_GQ_Buoyancy values), dragAxisScale, maxThrustN 3400000 (the figure in Sea State's BuoyancyModel comment), maxYawMomentNm. The box is an equivalent box: fill factor keeps mass and draft true, but the hull form, KB 3.26 m against 3.916 and BM against 4.786 differ from the real form; GM is matched."
+  lengthM: 141
+  beamM: 17.7
+  heightM: 13
+  designDraftM: 6.523
+  massKg: 8716750
+  metacentricHeightM: 1.5
+  gyradiusM: {x: 35.25, y: 35.25, z: 6.56}
+  addedMassFraction: {x: 0.5, y: 0.8, z: 0.05}
+  addedInertiaFraction: {x: 0.8, y: 0.5, z: 0.15}
+  probesAcross: 9
+  probesAlong: 24
+  heaveDampingRatio: 0.2
+  quadraticDragCd: 0.5
+  dragAxisScale: {x: 0.2, y: 1, z: 0.02}
+  maxThrustN: 3400000
+  maxYawMomentNm: 200000000

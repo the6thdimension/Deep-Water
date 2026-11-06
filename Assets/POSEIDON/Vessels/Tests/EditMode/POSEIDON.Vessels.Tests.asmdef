@@ -1,0 +1,30 @@
+{
+    "name": "POSEIDON.Vessels.Tests",
+    "rootNamespace": "POSEIDON.Vessels.Tests",
+    "references": [
+        "POSEIDON.Reckoning",
+        "POSEIDON.Reckoning.Tests",
+        "POSEIDON.Vessels",
+        "POSEIDON.Vessels.Authoring",
+        "DeepWater.Sea",
+        "Unity.Mathematics",
+        "Unity.Burst",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

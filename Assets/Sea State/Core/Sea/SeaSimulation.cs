@@ -203,6 +203,54 @@ namespace DeepWater.Sea.Core
             }
         }
 
+        /// <summary>
+        /// Copy everything that decides this sea's future into plain arrays: the clock, both baked
+        /// component sets and the cross-fade. The physics frame is left out because it is rebuilt
+        /// from these. Allocates, so it is for saves, not for every step.
+        /// </summary>
+        public SeaSimulationState CaptureState()
+        {
+            var current = new WaveComponent[_currentCount];
+            NativeArray<WaveComponent>.Copy(_current, current, _currentCount);
+            var previous = new WaveComponent[_previousCount];
+            NativeArray<WaveComponent>.Copy(_previous, previous, _previousCount);
+            return new SeaSimulationState
+            {
+                BaseTimeS = _clock.BaseTimeS,
+                StepsSinceBase = _clock.StepsSinceBase,
+                StepS = _clock.StepS,
+                TotalSteps = _clock.TotalSteps,
+                TransitionStartS = _transitionStartS,
+                TransitionDurationS = _transitionDurationS,
+                HasState = _hasState,
+                Conditions = Conditions,
+                LastBake = LastBake,
+                Current = current,
+                Previous = previous,
+            };
+        }
+
+        /// <summary>Put back a <see cref="CaptureState"/> and rebuild the physics frame for that instant.</summary>
+        public void RestoreState(SeaSimulationState state)
+        {
+            if (state == null) throw new ArgumentNullException(nameof(state));
+            if (state.Current.Length > MaxComponentsPerState || state.Previous.Length > MaxComponentsPerState)
+                throw new ArgumentException(
+                    $"Saved sea holds {state.Current.Length} and {state.Previous.Length} components; the limit is {MaxComponentsPerState}.");
+
+            NativeArray<WaveComponent>.Copy(state.Current, _current, state.Current.Length);
+            NativeArray<WaveComponent>.Copy(state.Previous, _previous, state.Previous.Length);
+            _currentCount = state.Current.Length;
+            _previousCount = state.Previous.Length;
+            _transitionStartS = state.TransitionStartS;
+            _transitionDurationS = state.TransitionDurationS;
+            _hasState = state.HasState;
+            _clock = SeaClock.Restored(state.BaseTimeS, state.StepsSinceBase, state.StepS, state.TotalSteps);
+            Conditions = state.Conditions;
+            LastBake = state.LastBake;
+            RebuildPhysicsFrame();
+        }
+
         public void Dispose()
         {
             if (_current.IsCreated) _current.Dispose();

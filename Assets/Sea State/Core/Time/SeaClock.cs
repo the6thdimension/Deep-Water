@@ -26,6 +26,16 @@ namespace DeepWater.Sea.Core
 
         public static SeaClock StartingAt(double timeS) => new SeaClock { _baseTimeS = timeS };
 
+        /// <summary>Base time of the current segment, s. With the two below, the clock's exact state for a save.</summary>
+        public double BaseTimeS => _baseTimeS;
+
+        /// <summary>Steps taken in the current segment.</summary>
+        public long StepsSinceBase => _stepsSinceBase;
+
+        /// <summary>Rebuild a clock from saved values, so a restored sea reads the same time bit for bit.</summary>
+        public static SeaClock Restored(double baseTimeS, long stepsSinceBase, double stepS, long totalSteps)
+            => new SeaClock { _baseTimeS = baseTimeS, _stepsSinceBase = stepsSinceBase, _stepS = stepS, TotalSteps = totalSteps };
+
         /// <summary>Advance one fixed step of <paramref name="stepS"/> seconds.</summary>
         public void Step(double stepS)
         {

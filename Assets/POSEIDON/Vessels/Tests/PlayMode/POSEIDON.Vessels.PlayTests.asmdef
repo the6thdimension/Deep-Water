@@ -1,0 +1,24 @@
+{
+    "name": "POSEIDON.Vessels.PlayTests",
+    "rootNamespace": "POSEIDON.Vessels.PlayTests",
+    "references": [
+        "POSEIDON.Reckoning",
+        "POSEIDON.Vessels",
+        "POSEIDON.Vessels.Examples",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

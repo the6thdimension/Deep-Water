@@ -1,0 +1,4 @@
+# Vendor sample and documentation folders: Unity never loads folders ending in ~,
+# and they are ~590 MB of demo scenes and images (2026-12-03 package move).
+/com.nwh.*/*~/
+/vietlabs.*/*~/

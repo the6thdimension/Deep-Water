@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc561ac79d22fd74dba6cf84dd95cded, type: 3}
+  m_Name: FallbackSurfacePreset
+  m_EditorClassIdentifier: 
+  chunkLifeDistance: 3
+  drawSkidmarks: 1
+  emitChunks: 0
+  emitParticles: 1
+  frictionPreset: {fileID: 11400000, guid: 21211030b85d8a44190f2a36324ef00e, type: 2}
+  maxChunkEmissionRateOverDistance: 1
+  maxChunkLifetime: 0.5
+  maxParticleEmissionRateOverDistance: 0.5
+  maxParticleLifetime: 3.5
+  name: Fallback/Default
+  particleColor: {r: 0.9056604, g: 0.9056604, b: 0.9056604, a: 1}
+  particleLifeDistance: 10
+  particleMaxAlpha: 0.8
+  particleSize: 2
+  particleType: 0
+  playSkidSounds: 1
+  playSurfaceSounds: 1
+  rollingResistanceMaxMultiplier: 1
+  skidmarkBaseIntensity: 0
+  skidmarkMaterial: {fileID: 2100000, guid: c7e8d482a1b3f994d8d941f26b3da76d, type: 2}
+  skidSoundClip: {fileID: 8300000, guid: 54bbc60051d16904d9fa34c6fff4b874, type: 3}
+  skidSoundPitch: 0.65
+  skidSoundVolume: 0
+  slipFactor: 1
+  slipSensitiveSurfaceSound: 0
+  surfaceSoundClip: {fileID: 8300000, guid: 77d6eaeb41d727a4681a2cc8654c60b2, type: 3}
+  surfaceSoundPitch: 1
+  surfaceSoundVolume: 0

@@ -1,0 +1,23 @@
+{
+    "name": "POSEIDON.Vessels.Editor",
+    "rootNamespace": "POSEIDON.Vessels.Editor",
+    "references": [
+        "POSEIDON.Vessels",
+        "POSEIDON.Vessels.Authoring",
+        "POSEIDON.Vessels.Examples",
+        "DeepWater.Sea",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.HighDefinition.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

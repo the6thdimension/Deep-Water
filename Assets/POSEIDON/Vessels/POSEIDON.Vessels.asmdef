@@ -1,0 +1,22 @@
+{
+    "name": "POSEIDON.Vessels",
+    "rootNamespace": "POSEIDON.Vessels",
+    "references": [
+        "POSEIDON.Reckoning",
+        "DeepWater.Sea",
+        "Unity.Mathematics",
+        "Unity.Collections",
+        "Unity.Burst",
+        "Unity.Entities",
+        "Unity.Physics"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

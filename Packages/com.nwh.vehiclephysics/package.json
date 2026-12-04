@@ -1,0 +1,54 @@
+{
+    "name": "com.nwh.vehiclephysics",
+    "version": "14.3.1",
+    "displayName": "NWH Vehicle Physics 2",
+    "description": "A complete vehicle simulation package for Unity game engine. Realistic, easy to use and highly customizable.",
+    "unity": "6000.0",
+    "unityRelease": "80f1",
+    "author": {
+        "name": "NWH Coding",
+        "email": "nwhcoding@gmail.com",
+        "url": "https://nwhcoding.com"
+    },
+    "documentationUrl": "https://nwhcoding.com/VehiclePhysics/",
+    "changelogUrl": "https://nwhcoding.com/VehiclePhysics/manual/Changelog.html",
+    "licensesUrl": "https://unity.com/legal/as-terms",
+    "dependencies": {
+        "com.unity.inputsystem": "1.11.2",
+        "com.unity.render-pipelines.universal": "17.0.3",
+        "com.nwh.common" : "14.3.1",
+        "com.nwh.wheelcontroller" : "14.3.1"
+    },
+    "samples": [
+        {
+            "displayName": "Base Sample",
+            "description": "Contains main demo scene, vehicles and assets. Requires NWH Common Package > Common Base Sample.",
+            "path": "Samples~/BaseSample"
+        },
+        {
+            "displayName": "Mobile Sample",
+            "description": "Contains mobile demo scene. Requires NWH Common Package > Common Base Sample and Base Sample.",
+            "path": "Samples~/MobileSample"
+        },
+        {
+            "displayName": "Multiplayer Mirror Sample",
+            "description": "Contains Mirror demo scene. Requires NWH Common Package > Common Base Sample, Base Sample, Mobile Sample and Mirror (Asset Store).",
+            "path": "Samples~/MultiplayerMirrorSample"
+        },
+        {
+            "displayName": "Multiplayer PUN2 Sample",
+            "description": "Contains Photon PUN 2 demo scene. Requires NWH Common Package > Common Base Sample, Base Sample, Mobile Sample and PUN 2 - FREE (Asset Store).",
+            "path": "Samples~/MultiplayerPUN2Sample"
+        },
+        {
+            "displayName": "Direct Input FFB Sample",
+            "description": "Self-contained Windows steering wheel and force feedback demo. No other samples required. Install the Unity-DirectInput libraries using https://github.com/arescec/Unity-DirectInput-NVP2.git#v1.2.1 and restart Unity. See the included readme for bindings and calibration.",
+            "path": "Samples~/DirectInputFFBSample"
+        },
+        {
+            "displayName": "HDRP Materials Sample",
+            "description": "Contains HDRP versions of the effect materials as a .unitypackage - double-click it after import to unpack. Requires Base Sample.",
+            "path": "Samples~/HDRPMaterialsSample"
+        }
+    ]
+}

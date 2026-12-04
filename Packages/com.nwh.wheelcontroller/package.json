@@ -1,0 +1,28 @@
+{
+    "name": "com.nwh.wheelcontroller",
+    "version": "14.3.1",
+    "displayName": "NWH Wheel Controller 3D",
+    "description": "A complete alternative to Unity's inbuilt WheelCollider. It allows for more realistic vehicle behavior, complete customization, and 3D ground detection.",
+    "unity": "6000.0",
+    "unityRelease": "80f1",
+    "author": {
+        "name": "NWH Coding",
+        "email": "nwhcoding@gmail.com",
+        "url": "https://nwhcoding.com"
+    },
+    "documentationUrl": "https://nwhcoding.com/WheelController3D/",
+    "changelogUrl": "https://nwhcoding.com/WheelController3D/manual/Changelog.html",
+    "licensesUrl": "https://unity.com/legal/as-terms",
+    "dependencies": {
+        "com.unity.inputsystem": "1.11.2",
+        "com.unity.render-pipelines.universal": "17.0.3",
+        "com.nwh.common" : "14.3.1"
+    },
+    "samples": [
+        {
+            "displayName": "Base Sample",
+            "description": "Contains main demo scene and assets. Requires NWH Common Package > Common Base Sample.",
+            "path": "Samples~/BaseSample"
+        }
+    ]
+}

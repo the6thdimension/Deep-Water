@@ -1,0 +1,30 @@
+{
+    "name": "com.nwh.common",
+    "version": "14.3.1",
+    "displayName": "NWH Common Package",
+    "description": "Common assets shared between NWH packages.",
+    "unity": "6000.0",
+    "unityRelease": "80f1",
+    "author": 
+    {
+        "name": "NWH Coding",
+        "email": "nwhcoding@gmail.com",
+        "url": "https://nwhcoding.com"
+    },
+    "documentationUrl": "https://nwhcoding.com/Common/",
+    "changelogUrl": "https://nwhcoding.com/Common/manual/Changelog.html",
+    "licensesUrl": "https://unity.com/legal/as-terms",
+    "dependencies":
+    {
+        "com.unity.inputsystem": "1.11.2",
+        "com.unity.render-pipelines.universal": "17.0.3",
+        "com.unity.ugui": "2.0.0"
+    },
+    "samples": [
+        {
+            "displayName": "Common Base Sample",
+            "description": "Contains shared demo assets. Import it before NWH samples that list Common Base Sample as a requirement.",
+            "path": "Samples~/CommonBaseSample"
+        }
+    ]
+}

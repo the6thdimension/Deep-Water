@@ -505,6 +505,12 @@ These are the fixed points around which the methodology orbits. Every principle 
 
 ---
 
+- **C71. If a rule owns its mass model, its contact solver has to see that model too.** Handing contacts to a physics engine whose bodies hold one scalar mass quietly undoes direction-correct added mass at the moment forces are largest. Use the engine for geometry (distance and point) and solve the impulses through your own per-axis masses. Exercised: `Assets/POSEIDON/Vessels/Modules/VesselJobs.cs`; max overlap 0.025 m under load against the spike's soft contact at 0.111 m, on 2026-11-05.
+
+- **C72. Test a speculative contact under sustained load, not only on a clean hit.** A speculative solver stops a single approach exactly, so one collision reads 0.000 m overlap and proves little. The number that means something comes from a body pinned under thrust against a moving hull. Exercised: `VesselGateTests.Contact_*`; demo hit 0.0000 m, pinned RHIB 0.0251 m with 88 touches, on 2026-11-05.
+
+- **C73. When a box hull must carry a real ship's numbers, scale the columns, not the box.** A box of a ship's length, beam and draft weighs about twice the ship, and a box of her mass floats at half her draft. A fill factor m / (rho L B d) on the column areas keeps mass, draft, length and beam true, and leaves BM unchanged; place the centre of mass to match GM. KB and BM still differ from the real form, so say so. Exercised: `VesselHullBuilder.Box`, DDG-51 numbers, roll period 11.61 s against IMO 10.83 s, on 2026-11-05.
+
 ## Open questions
 
 *Methodology decisions we haven't made yet. Re-visit periodically.*

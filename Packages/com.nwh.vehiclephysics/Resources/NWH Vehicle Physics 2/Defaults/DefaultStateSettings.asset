@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242cc1b715272294697a41ce58ba73b7, type: 3}
+  m_Name: DefaultStateSettings
+  m_EditorClassIdentifier: 
+  definitions:
+  - fullName: NWH.VehiclePhysics2.Brakes
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Effects.EffectManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Effects.ExhaustFlash
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Effects.ExhaustSmoke
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Effects.LightsManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Effects.SkidmarkManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Effects.SurfaceParticleManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.GroundDetection.GroundDetection
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Input.VehicleInputHandler
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.ABS.ABSModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Aerodynamics.AerodynamicsModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.AirSteer.AirSteerModule
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.ArcadeModule.ArcadeModule
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.CruiseControl.CruiseControlModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.ESC.ESCModule
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.FlipOver.FlipOverModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.FMOD.FMODModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Fuel.FuelModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Metrics.MetricsModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.ModuleManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.ModuleTemplate.ModuleTemplate
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.MotorcycleModule.MotorcycleModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.NOS.NOSSoundComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Modules.NOSModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Rigging.RiggingModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.SpeedLimiter.SpeedLimiterModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.TCS.TCSModule
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Trailer.TrailerHitchModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Modules.Trailer.TrailerModule
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.ClutchComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.DifferentialComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.EngineComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.Powertrain
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.TransmissionComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Powertrain.WheelComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.AirBrakeComponent
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.BlinkerComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.CrashComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.EngineFanComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.EngineRunningComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.EngineStartStopComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.ExhaustPopComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.ForcedInductionComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.GearChangeComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.HornComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.ReverseBeepComponent
+    initialized: 0
+    isEnabled: 0
+    lodIndex: -1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.SuspensionBumpComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.TransmissionWhineComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.TurboFlutterComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.WheelSkidComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Sound.SoundComponents.WheelTireNoiseComponent
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 0
+  - fullName: NWH.VehiclePhysics2.Sound.SoundManager
+    initialized: 0
+    isEnabled: 1
+    lodIndex: 1
+  - fullName: NWH.VehiclePhysics2.Steering
+    initialized: 0
+    isEnabled: 1
+    lodIndex: -1
+  LODs:
+  - {fileID: 11400000, guid: bbb1e1ce24d085d449fd467c6b98027c, type: 2}
+  - {fileID: 11400000, guid: 24c4d05d4c3c3c7498c50432e96397b6, type: 2}
+  - {fileID: 11400000, guid: d59985b42f140cc46b1d1fedec9e54a5, type: 2}

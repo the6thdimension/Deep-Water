@@ -639,7 +639,7 @@ MonoBehaviour:
     slip: 0
     slipCoefficient: 0.8
     speed: 0
-  activeFrictionPreset: {fileID: 11400000, guid: 52f3fe046bf34e847b54bdb89bf46442,
+  activeFrictionPreset: {fileID: 11400000, guid: 4e7ae29368ea8ee40b1e8d99821949e7,
     type: 2}
   applyForceToOthers: 0
   autoSetupLayerMask: 1
@@ -5288,7 +5288,7 @@ MonoBehaviour:
     slip: 0
     slipCoefficient: 0.8
     speed: 0
-  activeFrictionPreset: {fileID: 11400000, guid: 52f3fe046bf34e847b54bdb89bf46442,
+  activeFrictionPreset: {fileID: 11400000, guid: 4e7ae29368ea8ee40b1e8d99821949e7,
     type: 2}
   applyForceToOthers: 0
   autoSetupLayerMask: 1
@@ -8302,7 +8302,7 @@ MonoBehaviour:
     slip: 0
     slipCoefficient: 0.8
     speed: 0
-  activeFrictionPreset: {fileID: 11400000, guid: 52f3fe046bf34e847b54bdb89bf46442,
+  activeFrictionPreset: {fileID: 11400000, guid: 4e7ae29368ea8ee40b1e8d99821949e7,
     type: 2}
   applyForceToOthers: 0
   autoSetupLayerMask: 1
@@ -10001,7 +10001,7 @@ MonoBehaviour:
     slip: 0
     slipCoefficient: 0.8
     speed: 0
-  activeFrictionPreset: {fileID: 11400000, guid: 52f3fe046bf34e847b54bdb89bf46442,
+  activeFrictionPreset: {fileID: 11400000, guid: 4e7ae29368ea8ee40b1e8d99821949e7,
     type: 2}
   applyForceToOthers: 0
   autoSetupLayerMask: 1

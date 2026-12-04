@@ -1,0 +1,1 @@
+Check https://nwhcoding.com/VehiclePhysics/manual/InputSystemProvider.html for setup instructions.
